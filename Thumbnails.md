@@ -1,4 +1,4 @@
-#This page is dedicated to the thumbnails for the website
+# This page is dedicated to the thumbnails for the website
 ![tn16](https://github.com/BSIT32E3-POPSIK/Video_Streaming/assets/132931625/799953d4-38ff-4985-835c-3bc8fc8f887e)
 ![tn14](https://github.com/BSIT32E3-POPSIK/Video_Streaming/assets/132931625/0e8420aa-e899-43fe-9ceb-01dd014138bc)
 ![tn13](https://github.com/
