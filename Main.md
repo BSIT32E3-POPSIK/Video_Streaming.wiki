@@ -1,0 +1,3 @@
+![Screenshot 2024-06-02 193315](https://github.com/BSIT32E3-POPSIK/Video_Streaming/assets/161920565/0ca5c1f5-47d4-478c-953e-c17795d550e3)
+
+The purpose of this is to advertise the availability of free Filipino movies for streaming and central focus is on a prominent message saying, "Watch Free Filipino Movies!" with a call-to-action button labeled "Get Started!" inviting users to begin streaming the content. 
